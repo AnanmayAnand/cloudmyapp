@@ -1,3 +1,13 @@
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+>>>>>>> 1ea200d3b5b23d96e30120e6c1221159e222743d
 ### STS ###
 .apt_generated
 .classpath
@@ -32,11 +42,14 @@ build/
 .settings/
 .classpath
 .project
+<<<<<<< HEAD
 =======
 # Compiled class file
 *.class
 
 >>>>>>> 6e9984f4573c39862e9ee9baf65df546458129cd
+=======
+>>>>>>> 1ea200d3b5b23d96e30120e6c1221159e222743d
 # Log file
 *.log
 
@@ -59,6 +72,10 @@ build/
 hs_err_pid*
 replay_pid*
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> cbcba680cb2216f66dc458f4e4d513843992d29f
 =======
 >>>>>>> 6e9984f4573c39862e9ee9baf65df546458129cd
+=======
+>>>>>>> cbcba680cb2216f66dc458f4e4d513843992d29f
+>>>>>>> 1ea200d3b5b23d96e30120e6c1221159e222743d
